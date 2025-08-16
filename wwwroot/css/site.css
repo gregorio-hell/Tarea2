@@ -1,0 +1,265 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+  background: linear-gradient(120deg, #e0e7ff 0%, #f8fafc 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #22223b;
+}
+
+.container-pro {
+  max-width: 700px;
+  margin: 48px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(30, 41, 59, 0.10);
+  padding: 40px 32px 32px 32px;
+  border: 1px solid #e0e7ff;
+}
+
+.movie-categories, .movie-list, .suggest-form, .thankyou-message {
+  max-width: 700px;
+  margin: 48px auto;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 6px 32px rgba(30, 41, 59, 0.10);
+  padding: 40px 32px 32px 32px;
+  border: 1px solid #e0e7ff;
+}
+
+.movie-categories h2, .movie-list h2, .suggest-form h2, .thankyou-message h2 {
+  text-align: center;
+  margin-bottom: 28px;
+  font-weight: 700;
+  color: #3a3a5a;
+  letter-spacing: 1px;
+}
+.movie-categories ul, .movie-list ul {
+  list-style: none;
+  padding: 0;
+}
+.movie-categories li, .movie-list li {
+  margin: 16px 0;
+  font-size: 1.13em;
+  padding: 10px 0 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.2s;
+}
+.movie-categories li:last-child, .movie-list li:last-child {
+  border-bottom: none;
+}
+.movie-categories a, .movie-list a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.movie-categories a:hover, .movie-list a:hover {
+  color: #1e293b;
+  text-decoration: underline;
+}
+
+.suggest-form form > div {
+  margin-bottom: 20px;
+}
+.suggest-form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #374151;
+}
+.suggest-form input[type="text"],
+.suggest-form input[type="number"] {
+  width: 100%;
+  padding: 10px;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1em;
+  background: #f1f5f9;
+  transition: border 0.2s;
+}
+.suggest-form input[type="text"]:focus,
+.suggest-form input[type="number"]:focus {
+  border: 1.5px solid #2563eb;
+  outline: none;
+  background: #fff;
+}
+.suggest-form button[type="submit"] {
+  background: linear-gradient(90deg, #2563eb 0%, #6366f1 100%);
+  color: #fff;
+  border: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+  font-size: 1.08em;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(30, 41, 59, 0.08);
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.suggest-form button[type="submit"]:hover {
+  background: linear-gradient(90deg, #1e293b 0%, #6366f1 100%);
+  box-shadow: 0 4px 16px rgba(30, 41, 59, 0.13);
+}
+.suggest-form a, .thankyou-message a, .movie-list a, .movie-categories a {
+  display: inline-block;
+  margin-top: 18px;
+  color: #6366f1;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.suggest-form a:hover, .thankyou-message a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+.thankyou-message {
+  text-align: center;
+  padding-top: 60px;
+  padding-bottom: 60px;
+}
+.thankyou-message p {
+  font-size: 1.15em;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 600px) {
+  .container-pro, .movie-categories, .movie-list, .suggest-form, .thankyou-message {
+    padding: 18px 6vw 18px 6vw;
+    max-width: 98vw;
+  }
+  .movie-categories h2, .movie-list h2, .suggest-form h2, .thankyou-message h2 {
+    font-size: 1.2em;
+  }
+}
+
+.movie-categories {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+}
+.movie-categories h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.movie-categories ul {
+  list-style: none;
+  padding: 0;
+}
+.movie-categories li {
+  margin: 12px 0;
+  font-size: 1.1em;
+}
+.movie-categories a {
+  color: #258cfb;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.movie-categories a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+.movie-list {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+}
+.movie-list h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.movie-list ul {
+  list-style: none;
+  padding: 0;
+}
+.movie-list li {
+  margin: 10px 0;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+.movie-list li:last-child {
+  border-bottom: none;
+}
+
+.suggest-form {
+  max-width: 500px;
+  margin: 40px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+}
+.suggest-form h2 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+.suggest-form form > div {
+  margin-bottom: 16px;
+}
+.suggest-form label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.suggest-form input[type="text"],
+.suggest-form input[type="number"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1em;
+}
+.suggest-form button[type="submit"] {
+  background: #258cfb;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 4px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.suggest-form button[type="submit"]:hover {
+  background: #0056b3;
+}
+.thankyou-message {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 32px 24px;
+  text-align: center;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}

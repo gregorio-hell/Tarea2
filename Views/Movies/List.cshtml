@@ -1,0 +1,14 @@
+@model tarea2.Models.MovieCategory
+@{
+    ViewData["Title"] = $"Películas de {Model.Name}";
+}
+<div class="movie-list">
+    <h2>Películas de @Model.Name</h2>
+    <ul>
+    @foreach (var movie in Model.Movies)
+    {
+        <li><b>@movie.Title</b> - @movie.Director (@movie.Year)</li>
+    }
+    </ul>
+    <a asp-action="Index">Volver a categorías</a> | <a asp-action="Suggest">Sugerir una película</a>
+</div>

@@ -1,0 +1,16 @@
+@model List<tarea2.Models.MovieCategory>
+@{
+    ViewData["Title"] = "Categorías de Películas";
+}
+<div class="movie-categories">
+    <h2>Categorías de Películas</h2>
+    <ul>
+    @foreach (var cat in Model)
+    {
+        <li>
+            <a asp-action="List" asp-route-category="@cat.Name">@cat.Name</a>
+        </li>
+    }
+    </ul>
+    <a asp-action="Suggest">¿Deseas sugerir una película?</a>
+</div>
